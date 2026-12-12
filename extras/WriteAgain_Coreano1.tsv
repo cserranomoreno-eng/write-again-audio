@@ -1,0 +1,474 @@
+coreano	pronunciacion	espanol	leccion
+아이	(ai)	niño, niña	L00
+오이	(oi)	pepino	L00
+우유	(uyu)	leche	L00
+여우	(yeou)	zorro	L00
+나라	(nara)	país	L00
+나무	(namu)	árbol	L00
+바다	(bada)	mar	L00
+모자	(moja)	gorra, sombrero	L00
+가수	(gasu)	cantante	L00
+지도	(jido)	mapa	L00
+두부	(dubu)	tofu	L00
+고기	(gogi)	carne	L00
+우리	(uri)	nosotros	L00
+바지	(baji)	pantalón	L00
+어머니	(eomeoni)	madre	L00
+아버지	(abeoji)	padre	L00
+하나	(hana)	uno (nativo)	L00
+기차	(gicha)	tren	L00
+치마	(chima)	falda	L00
+커피	(keopi)	café	L00
+피자	(pija)	pizza	L00
+토마토	(tomato)	tomate	L00
+카드	(kadeu)	tarjeta	L00
+버스	(beoseu)	autobús	L00
+아빠	(appa)	papá	L00
+오빠	(oppa)	hermano mayor (dicho por una mujer)	L00
+토끼	(tokki)	conejo	L00
+아저씨	(ajeossi)	señor	L00
+찌개	(jjigae)	guiso coreano	L00
+개	(gae)	perro	L00
+노래	(norae)	canción	L00
+사과	(sagwa)	manzana	L00
+과자	(gwaja)	galleta, aperitivo	L00
+의자	(uija)	silla	L00
+회사	(hoesa)	empresa	L00
+시계	(sigye)	reloj	L00
+돼지	(dwaeji)	cerdo	L00
+귀	(gwi)	oreja	L00
+뭐	(mwo)	qué	L00
+밥	(bap)	arroz cocido, comida	L00
+물	(mul)	agua	L00
+집	(jip)	casa	L00
+책	(chaek)	libro	L00
+문	(mun)	puerta	L00
+산	(san)	montaña	L00
+강	(gang)	río	L00
+옷	[옫]	ropa	L00
+꽃	[꼳]	flor	L00
+사람	(saram)	persona	L00
+이름	(ireum)	nombre	L00
+친구	(chingu)	amigo, amiga	L00
+한국	(hanguk)	Corea	L00
+서울	(seoul)	Seúl	L00
+성수	(seongsu)	Seongsu (barrio)	L00
+한강	(hangang)	río Han	L00
+김밥	(gimbap)	rollo de arroz y alga	L00
+학생	[학쌩]	estudiante	L00
+서울숲	[서울숩]	Bosque de Seúl (parque)	L00
+지하철	(jihacheol)	metro	L00
+선생님	(seonsaengnim)	profesor, profesora	L00
+안녕하세요		hola, buenos días/tardes	L01
+안녕히 가세요		adiós (a quien se va)	L01
+안녕히 계세요	[안녕히 게세요]	adiós (a quien se queda)	L01
+반갑습니다	[반갑씀니다]	encantado/a de conocerte	L01
+감사합니다	[감사함니다]	gracias	L01
+네		sí	L01
+아니요		no	L01
+저		yo (forma humilde)	L01
+씨		tratamiento tras el nombre (≈ señor/a, pero entre iguales)	L01
+스페인		España	L01
+멕시코		México	L01
+일본		Japón	L01
+중국		China	L01
+미국		Estados Unidos	L01
+프랑스		Francia	L01
+독일	[도길]	Alemania	L01
+영국		Reino Unido	L01
+직업	[지겁]	profesión	L01
+회사원		empleado/a de oficina	L01
+의사		médico/a	L01
+요리사		cocinero/a	L01
+엔지니어		ingeniero/a	L01
+어느		qué / cuál (delante de un nombre)	L01
+공책		cuaderno	L02
+연필		lápiz	L02
+볼펜		bolígrafo	L02
+지우개		goma de borrar	L02
+가방		bolso, mochila	L02
+휴대폰		teléfono móvil	L02
+노트북		ordenador portátil	L02
+안경		gafas	L02
+우산		paraguas	L02
+지갑		cartera, monedero	L02
+열쇠	[열쐬]	llave	L02
+방		habitación	L02
+책상	[책쌍]	escritorio, mesa de estudio	L02
+침대		cama	L02
+거울		espejo	L02
+컵		vaso, taza	L02
+사진		foto	L02
+상자		caja	L02
+선물		regalo	L02
+이거 / 이것		esto (cerca de mí)	L02
+그거 / 그것		eso (cerca de ti)	L02
+저거 / 저것		aquello (lejos de los dos)	L02
+누구		quién / de quién	L02
+제		mi (forma humilde)	L02
+학교	[학꾜]	escuela	L03
+교실		aula	L03
+화장실		baño, aseo	L03
+사무실		oficina, despacho	L03
+도서관		biblioteca	L03
+식당	[식땅]	restaurante, comedor	L03
+카페		cafetería	L03
+편의점	[펴니점]	tienda de conveniencia	L03
+은행		banco	L03
+약국	[약꾹]	farmacia	L03
+역		estación	L03
+층		planta, piso (1층 = planta baja)	L03
+지하		sótano, subterráneo	L03
+엘리베이터		ascensor	L03
+계단	[게단]	escaleras	L03
+창문		ventana	L03
+칠판		pizarra	L03
+쓰레기통		papelera	L03
+어디		dónde	L03
+여기		aquí	L03
+거기		ahí	L03
+저기		allí	L03
+근처		cerca, alrededores	L03
+위		encima, arriba	L03
+아래 / 밑		debajo	L03
+앞		delante	L03
+뒤		detrás	L03
+옆		al lado	L03
+안		dentro	L03
+밖	[박]	fuera	L03
+있어요	[이써요]	hay / está / tengo	L03
+없어요	[업써요]	no hay / no está / no tengo	L03
+가다		ir	L04
+오다		venir	L04
+먹다	[먹따]	comer	L04
+마시다		beber	L04
+보다		ver, mirar	L04
+자다		dormir	L04
+일어나다	[이러나다]	levantarse, despertarse	L04
+만나다		quedar con, encontrarse con	L04
+사다		comprar	L04
+읽다	[익따]	leer	L04
+배우다		aprender	L04
+쉬다		descansar	L04
+살다		vivir	L04
+공부하다		estudiar	L04
+일하다		trabajar	L04
+운동하다		hacer deporte	L04
+요리하다		cocinar	L04
+좋아하다	[조아하다]	gustar (me gusta…)	L04
+아침		mañana; desayuno	L04
+점심		mediodía; comida	L04
+저녁		tarde-noche; cena	L04
+빵		pan	L04
+영화		película	L04
+운동		deporte, ejercicio	L04
+매일		todos los días	L04
+오늘		hoy	L04
+보통		normalmente	L04
+같이	[가치]	juntos	L04
+원		won (moneda)	L05
+얼마		cuánto (precio)	L05
+현금		efectivo	L05
+영수증		tique, recibo	L05
+봉투		bolsa	L05
+전화번호		número de teléfono	L05
+공		cero (en teléfonos)	L05
+메뉴		carta, menú	L05
+떡볶이	[떡뽀끼]	pasta de arroz picante	L05
+라면		fideos instantáneos (ramyeon)	L05
+순대		morcilla coreana	L05
+만두		empanadillas (dumplings)	L05
+어묵		pastel de pescado	L05
+주스		zumo	L05
+아이스크림		helado	L05
+사장님		dueño/a del local (tratamiento)	L05
+손님		cliente	L05
+점원		dependiente/a	L05
+어서 오세요		¡bienvenido/a! (al entrar en una tienda)	L05
+주세요		deme, póngame, por favor	L05
+여기요		¡perdone! (para llamar); aquí tiene	L05
+여기 있어요	[여기 이써요]	aquí tiene	L05
+괜찮아요	[괜차나요]	no, gracias; está bien	L05
+맛있어요	[마시써요]	está rico	L05
+비싸요		es caro	L05
+싸요		es barato	L05
+도		también (partícula)	L05
+만		solo (partícula); también es el número 10.000	L05
+분식 / 분식집	[분식찝]	comida sencilla (김밥, 떡볶이…) / puesto donde la sirven	L05
+시		hora (en la hora del reloj: tres en punto = 세 시)	L06
+분		minuto	L06
+반		y media	L06
+몇		cuántos/as; qué (número)	L06
+오전		mañana (a. m.)	L06
+오후		tarde (p. m.)	L06
+시간		tiempo; hora (duración)	L06
+지금		ahora	L06
+내일		mañana (el día siguiente)	L06
+일찍		temprano	L06
+빨리		rápido, deprisa	L06
+명		clasificador de personas	L06
+잔		vaso, taza (clasificador)	L06
+병		botella (clasificador)	L06
+권		clasificador de libros	L06
+살		años (de edad)	L06
+줄		rollo (clasificador de 김밥)	L06
+수업		clase	L06
+약속		cita, compromiso, plan	L06
+시작하다	[시자카다]	empezar	L06
+끝나다	[끈나다]	terminar	L06
+기다리다		esperar	L06
+알다		saber, conocer	L06
+늦다	[늗따]	llegar tarde; ser tarde	L06
+어때요?		¿qué tal…?, ¿te va bien…?	L06
+아메리카노		café americano	L06
+라테		café con leche (latte)	L06
+차		té	L06
+케이크		tarta, pastel	L06
+직원		empleado/a, camarero/a	L06
+생일		cumpleaños	L07
+언제		cuándo	L07
+년		año (en fechas)	L07
+월		mes (en fechas)	L07
+일		día (en fechas)	L07
+며칠		qué día (del mes)	L07
+어제		ayer	L07
+주말		fin de semana	L07
+지난주		la semana pasada	L07
+이번 주	[이번 쭈]	esta semana	L07
+다음 주	[다음 쭈]	la semana que viene	L07
+월요일	[워료일]	lunes	L07
+화요일		martes	L07
+수요일		miércoles	L07
+목요일	[모교일]	jueves	L07
+금요일	[그묘일]	viernes	L07
+토요일		sábado	L07
+일요일	[이료일]	domingo	L07
+무슨 요일	[무슨 뇨일]	qué día de la semana	L07
+파티		fiesta	L07
+미역국	[미역꾹]	sopa de algas	L07
+축하하다	[추카하다]	felicitar	L07
+받다	[받따]	recibir	L07
+주다		dar	L07
+만들다		hacer, preparar	L07
+찍다	[찍따]	hacer (una foto)	L07
+노래하다		cantar	L07
+춤추다		bailar	L07
+재미있다	[재미이따]	ser divertido/interesante	L07
+비빔밥	[비빔빱]	arroz mezclado con verduras	L08
+불고기		ternera marinada a la parrilla	L08
+김치찌개		guiso de kimchi	L08
+된장찌개		guiso de pasta de soja	L08
+삼겹살	[삼겹쌀]	panceta a la parrilla	L08
+냉면		fideos fríos	L08
+김치		kimchi	L08
+반찬		guarniciones (platillos que acompañan)	L08
+생선		pescado	L08
+채소		verdura	L08
+계란		huevo	L08
+땅콩		cacahuete	L08
+음료수	[음뇨수]	bebida (refresco)	L08
+술		bebida alcohólica	L08
+맥주	[맥쭈]	cerveza	L08
+숟가락	[숟까락]	cuchara	L08
+젓가락	[저까락]	palillos	L08
+메뉴판		carta	L08
+인분		ración (para una persona)	L08
+주문하다		pedir (en un restaurante)	L08
+시키다		pedir (coloquial)	L08
+짜다		estar salado	L08
+달다		estar dulce	L08
+맛없다	[마덥따]	no estar rico	L08
+매워요		pica, está picante (la regla, en la L9)	L08
+배고파요		tengo hambre (expresión fija)	L08
+배불러요		estoy lleno/a (expresión fija)	L08
+잘 먹겠습니다	[잘 먹껟씀니다]	¡que aproveche! (lo dice quien va a comer)	L08
+잘 먹었습니다	[잘 머걷씀니다]	gracias por la comida (al terminar)	L08
+못	[몯]	no poder (negación de capacidad)	L08
+음식		comida (plato, cocina)	L08
+조금		un poco (coloquial: 좀)	L08
+날씨		tiempo (meteorológico)	L09
+맑다	[막따]	estar despejado	L09
+흐리다		estar nublado	L09
+비		lluvia (비가 와요 = llueve)	L09
+눈		nieve (눈이 와요 = nieva)	L09
+바람		viento (바람이 불어요 = hace viento)	L09
+기온		temperatura	L09
+덥다	[덥따]	hacer calor	L09
+춥다	[춥따]	hacer frío	L09
+쉽다	[쉽따]	ser fácil	L09
+어렵다	[어렵따]	ser difícil	L09
+가깝다	[가깝따]	estar cerca	L09
+맵다	[맵따]	picar (comida)	L09
+따뜻하다	[따뜨타다]	hacer buen tiempo, templado	L09
+시원하다		estar fresco (agradable)	L09
+멀다		estar lejos	L09
+입다	[입따]	ponerse, llevar (ropa); regular	L09
+타다		montar, subir (bici, metro…)	L09
+산책하다	[산채카다]	pasear	L09
+계절	[게절]	estación del año	L09
+봄		primavera	L09
+여름		verano	L09
+가을		otoño	L09
+겨울		invierno	L09
+공원		parque	L09
+자전거		bicicleta	L09
+코트		abrigo	L09
+반팔		manga corta (camiseta)	L09
+너무		demasiado; muy (coloquial)	L09
+택시		taxi	L10
+비행기		avión	L10
+걸어서		a pie, andando	L10
+교통카드		tarjeta de transporte	L10
+호선		línea (2호선 = línea 2)	L10
+정거장		parada	L10
+정류장	[정뉴장]	parada de autobús	L10
+출구		salida	L10
+방향		dirección, sentido	L10
+반대		contrario, opuesto	L10
+다음		siguiente	L10
+이번		este/a (de ahora)	L10
+내리다		bajar (de un transporte)	L10
+갈아타다	[가라타다]	hacer transbordo	L10
+걸리다		tardar (tiempo)	L10
+나가다		salir	L10
+들어오다	[드러오다]	entrar (hacia aquí)	L10
+왼쪽		izquierda	L10
+오른쪽		derecha	L10
+쭉		todo recto, sin parar	L10
+골목		callejón, calle estrecha	L10
+건물		edificio	L10
+어떻게	[어떠케]	cómo	L10
+얼마나		cuánto (tiempo, cantidad)	L10
+쯤		más o menos (tras un número)	L10
+실례합니다	[실례함니다]	perdone (para preguntar algo)	L10
+계획	[게획]	plan	L11
+아마		quizá, probablemente	L11
+꼭		sin falta, seguro	L11
+아직		todavía, aún	L11
+놀다		divertirse, salir, quedar para pasarlo bien	L11
+찾다	[찯따]	buscar; sacar (dinero)	L11
+빌리다		tomar prestado, alquilar	L11
+여행하다		viajar	L11
+쇼핑하다		ir de compras	L11
+등산하다		hacer senderismo, subir a la montaña	L11
+구경하다		ver, visitar (por curiosidad)	L11
+청소하다		limpiar	L11
+빨래하다		hacer la colada	L11
+시장		mercado	L11
+백화점	[배콰점]	grandes almacenes	L11
+영화관		cine	L11
+미술관		museo de arte	L11
+박물관	[방물관]	museo	L11
+찜질방		sauna coreana	L11
+노래방		karaoke (sala privada)	L11
+전시회		exposición	L11
+공연		espectáculo, concierto	L11
+돈		dinero	L11
+표		entrada, billete	L12
+장		clasificador de hojas y entradas (표 두 장)	L12
+자막		subtítulos	L12
+코미디		comedia	L12
+액션		acción (película de acción)	L12
+드라마		serie de televisión	L12
+콘서트		concierto	L12
+팝콘		palomitas	L12
+무슨		qué (tipo de)	L12
+문자	[문짜]	mensaje de texto	L12
+전화		teléfono, llamada	L12
+전화하다		llamar por teléfono	L12
+보내다		enviar	L12
+연락하다	[열라카다]	contactar, avisar	L12
+초대하다		invitar	L12
+예매하다		comprar entradas por adelantado	L12
+생각하다	[생가카다]	pensar	L12
+그래요		de acuerdo; ¿ah, sí?	L12
+미안해요		lo siento	L12
+다음에		la próxima vez, otro día	L12
+혼자		solo/a	L12
+먼저		primero, antes	L12
+하고		y; con (oral)	L12
+와 / 과		y; con (escrito)	L12
+한테 / 에게		a (alguien): 친구한테 전화해요	L12
+가족		familia	L13
+부모님		padres	L13
+할아버지	[하라버지]	abuelo	L13
+할머니		abuela	L13
+아빠 / 엄마		papá / mamá	L13
+형		hermano mayor (de un chico)	L13
+누나		hermana mayor (de un chico)	L13
+언니		hermana mayor (de una chica)	L13
+동생		hermano/a menor	L13
+남동생 / 여동생		hermano menor / hermana menor	L13
+남편 / 아내		marido / mujer (esposa)	L13
+아들 / 딸		hijo / hija	L13
+고향		lugar de origen, tierra natal	L13
+나이		edad	L13
+대학생	[대학쌩]	estudiante universitario/a	L13
+연세		edad (honorífico de 나이)	L13
+성함		nombre (honorífico de 이름)	L13
+댁		casa (honorífico de 집)	L13
+계시다		estar (honorífico de 있다)	L13
+드시다		comer, beber (honorífico de 먹다/마시다)	L13
+주무시다		dormir (honorífico de 자다)	L13
+말씀하시다		decir, hablar (honorífico de 말하다)	L13
+가르치다		enseñar	L13
+결혼하다	[겨로나다]	casarse	L13
+다니다		ir con regularidad (a la escuela, al trabajo)	L13
+건강하다		estar sano/a	L13
+취미		afición, hobby	L14
+축구		fútbol	L14
+야구		béisbol	L14
+농구		baloncesto	L14
+수영		natación	L14
+테니스		tenis	L14
+요가		yoga	L14
+춤		baile	L14
+기타		guitarra	L14
+피아노		piano	L14
+그림		dibujo, pintura	L14
+게임		videojuegos	L14
+동아리		club (de estudiantes)	L14
+치다		tocar (piano, guitarra); jugar (tenis)	L14
+추다		bailar (춤을 추다)	L14
+그리다		dibujar, pintar	L14
+연습하다	[연스파다]	practicar, ensayar	L14
+잘하다		hacer bien, dársele bien	L14
+못하다	[모타다]	hacer mal, no dársele bien	L14
+운전하다		conducir	L14
+좋다	[조타]	estar bien, ser bueno; gustar (N이/가 좋아요)	L14
+재미없다	[재미업따]	ser aburrido	L14
+자주		a menudo	L14
+가끔		a veces	L14
+매주		todas las semanas	L14
+일주일에 한 번	[일쭈이레 한 번]	una vez por semana	L14
+전혀		nada, en absoluto (con negación)	L14
+잘		bien	L14
+몸		cuerpo	L15
+머리		cabeza; pelo	L15
+코		nariz	L15
+입		boca	L15
+목		garganta; cuello	L15
+배		barriga, estómago	L15
+허리		cintura, zona lumbar	L15
+팔 / 다리		brazo / pierna	L15
+손 / 발		mano / pie	L15
+감기		resfriado	L15
+열		fiebre (열이 나요 = tengo fiebre)	L15
+기침		tos (기침을 해요 = toso)	L15
+콧물	[콘물]	mocos (콧물이 나요)	L15
+약		medicina	L15
+병원		hospital, clínica, consulta	L15
+약사	[약싸]	farmacéutico/a	L15
+마스크		mascarilla	L15
+푹		bien, a fondo (푹 쉬세요 = descanse bien)	L15
+아프다		doler; estar enfermo/a	L15
+바쁘다		estar ocupado/a	L15
+나쁘다		ser malo/a	L15
+예쁘다		ser bonito/a	L15
+기쁘다		estar contento/a	L15
+슬프다		estar triste	L15
+크다		ser grande	L15
+쓰다		escribir; usar; ponerse (mascarilla, gorra)	L15
+걱정하다	[걱쩡하다]	preocuparse	L15
+피곤하다		estar cansado/a	L15
+씻다	[씯따]	lavar(se)	L15
